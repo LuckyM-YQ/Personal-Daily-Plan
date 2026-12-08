@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#4A90D9">
+  <title>每日打卡计划</title>
+  <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+  <div class="app">
+    <div class="screen active" id="page-home">
+      <div class="nav-bar">
+        <span>📅 今日打卡</span>
+        <a href="admin/index.html" class="nav-admin">管理</a>
+      </div>
+
+      <div id="datePicker" class="date-picker"></div>
+      
+      <div class="header">
+        <div class="greeting">你好！</div>
+        <div class="date-info">
+          <span class="date">2026-12-08</span>
+          <span class="week">周一</span>
+        </div>
+      </div>
+
+      <div class="stats-card">
+        <div class="stat-item">
+          <div class="stat-value">0</div>
+          <div class="stat-label">今日已打卡</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-value">0</div>
+          <div class="stat-label">今日计划</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-value">0</div>
+          <div class="stat-label">累计打卡</div>
+        </div>
+      </div>
+
+      <div id="stageInfoCard" class="stage-info-card" style="display:none"></div>
+
+      <div id="planListContainer"></div>
+    </div>
+
+    <div class="screen" id="page-plans">
+      <div class="nav-bar">
+        <span>📋 计划列表</span>
+        <a href="#" class="nav-back" onclick="switchTab('home');return false;">返回</a>
+      </div>
+      <div id="plansListContainer"></div>
+    </div>
+
+    <div class="screen" id="page-records">
+      <div class="nav-bar">
+        <span>📊 打卡记录</span>
+        <a href="#" class="nav-back" onclick="switchTab('home');return false;">返回</a>
+      </div>
+      
+      <div class="summary-card">
+        <div class="summary-item">
+          <div class="summary-value">0</div>
+          <div class="summary-label">打卡天数</div>
+        </div>
+        <div class="summary-divider"></div>
+        <div class="summary-item">
+          <div class="summary-value">0</div>
+          <div class="summary-label">累计打卡</div>
+        </div>
+      </div>
+
+      <div id="recordsContainer"></div>
+    </div>
+
+    <div class="tab-bar">
+      <div class="tab-bar-item active" onclick="switchTab('home')">
+        <div class="tab-icon">🏠</div>
+        <div class="tab-text">今日打卡</div>
+      </div>
+      <div class="tab-bar-item" onclick="switchTab('plans')">
+        <div class="tab-icon">📅</div>
+        <div class="tab-text">计划列表</div>
+      </div>
+      <div class="tab-bar-item" onclick="switchTab('records')">
+        <div class="tab-icon">📊</div>
+        <div class="tab-text">打卡记录</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="preview.js"></script>
+</body>
+</html>
